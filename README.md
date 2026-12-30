@@ -90,6 +90,31 @@ Available versions:
 - 4.4.4
 ```
 
+### Example: TUI
+
+Running the program without arguments (or with `--tui`) opens the terminal user interface. Use the arrow keys to navigate and `Enter` to select an option.
+
+```text
+┌ffmpeg-version-manager v0.2.0─────────────────────────────────────────┐
+│ Install      │ 9.1                                                   │
+│ Uninstall    │ 9.0.2 (Current)                                       │
+│ Exit         │ 9.0.1                                                 │
+│              │ 9.0-psy                                               │
+│              │ 8.1.3                                                 │
+│              │ 8.1.2                                                 │
+│              │ 8.1                                                   │
+│              │ 8.0                                                   │
+│              │ 7.1.5                                                 │
+│              │ 7.1.1                                                 │
+│              │ 7.1                                                   │
+│              │ 6.1.3                                                 │
+│              │ 6.1.2                                                 │
+│              │ 6.0                                                   │
+│              │ 5.1.3                                                 │
+│              │ 4.4.4                                                 │
+└──────────────┴───────────────────────────────────────────────────────┘
+```
+
 ## Contributing
 
 Contributions are welcome! Open an issue or submit a pull request.
