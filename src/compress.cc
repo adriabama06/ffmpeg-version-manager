@@ -159,6 +159,16 @@ int extract_from_memory_to_folder(const std::string &filedata, const std::filesy
                 cerr << "Warning: could not set permissions for " << full_dest_path << ". " << e.what() << endl;
             }
         }
+
+        // Make sure ffmpeg/ffplay/ffprobe are executable
+        const string filename = full_dest_path.filename().string();
+        if (filename == "ffmpeg" || filename == "ffplay" || filename == "ffprobe") {
+            try {
+                fs::permissions(full_dest_path, fs::perms::owner_exec | fs::perms::group_exec | fs::perms::others_exec, fs::perm_options::add);
+            } catch (const exception& e) {
+                cerr << "Warning: could not set execute permissions for " << full_dest_path << ". " << e.what() << endl;
+            }
+        }
 #endif
     }
 
