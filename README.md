@@ -48,6 +48,48 @@ Download the latest release from [GitHub Releases](https://github.com/adriabama0
 
 After installation, use the `./ffmpeg-version-manager` command. Or on windows execute `ffmpeg-version-manager.exe`
 
+### Example: `--help`
+
+```text
+ffmpeg-version-manager v0.2.0
+Arguments:
+   -h/--help              -> Print this screen.
+   -u/--uninstall         -> Uninstall the current ffmpeg-vm installed and the current env.
+   -i/--install <version> -> Install the version requested and creates the env. Also you can pass "latest" and it will automatically pick the last build for your os.
+   -l/--list              -> Display the versions availables for your platform.
+   --tui                  -> Force run terminal user interface, ignoring the rest of the arguments. -h or -l have priority, so the first argument will be the one who decides the action.
+
+Environment variables:
+   - FFMPEGVM_PATH        -> Change where ffmpeg is installed, by default is installed in $HOME/ffmpeg-vm
+   - FFMPEGVM_URL         -> Change where ffmpeg versions are fetched, by default is https://raw.githubusercontent.com/adriabama06/FFmpeg-Builds-Archive/refs/heads/main/ffmpeg-list.json
+
+Thanks for using my program ;D - https://github.com/adriabama06/ffmpeg-version-manager
+```
+
+### Example: `-l`
+
+```text
+Fetching versions from 'https://raw.githubusercontent.com/adriabama06/FFmpeg-Builds-Archive/refs/heads/main/ffmpeg-list.json'...
+16 loaded for this platform
+Available versions:
+- 9.1
+- 9.0.2 (Current)
+- 9.0.1
+- 9.0-psy
+- 8.1.3
+- 8.1.2
+- 8.1
+- 8.0
+- 7.1.5
+- 7.1.1
+- 7.1
+- 6.1.3
+- 6.1.2
+- 6.0
+- 5.1.3
+- 4.4.4
+```
+
 ## Contributing
 
 Contributions are welcome! Open an issue or submit a pull request.
