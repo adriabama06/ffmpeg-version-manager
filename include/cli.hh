@@ -10,7 +10,8 @@ enum CLI_EXIT_STATUS {
     NO_VERSIONS_TO_INSTALL,
     ERROR_DOWNLOADING,
     ERROR_EXTRACTING,
-    ALREADY_INSTALLED
+    ALREADY_INSTALLED,
+    FORCE_RUN_TUI
 };
 
 inline std::string to_string(CLI_EXIT_STATUS status) {
@@ -22,6 +23,7 @@ inline std::string to_string(CLI_EXIT_STATUS status) {
         case CLI_EXIT_STATUS::ERROR_DOWNLOADING: return "ERROR_DOWNLOADING";
         case CLI_EXIT_STATUS::ERROR_EXTRACTING: return "ERROR_EXTRACTING";
         case CLI_EXIT_STATUS::ALREADY_INSTALLED: return "ALREADY_INSTALLED";
+        case CLI_EXIT_STATUS::FORCE_RUN_TUI: return "FORCE_RUN_TUI";
     }
     return "Unknown";
 }

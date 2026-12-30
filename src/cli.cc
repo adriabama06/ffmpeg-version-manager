@@ -28,6 +28,7 @@ void print_help()
     cout << "   -u/--uninstall         -> Uninstall the current ffmpeg-vm installed and the current env." << endl;
     cout << "   -i/--install <version> -> Install the version requested and creates the env. Also you can pass \"latest\" and it will automatically pick the last build for your os." << endl;
     cout << "   -l/--list              -> Display the versions availables for your platform." << endl;
+    cout << "   --tui                  -> Force run terminal user interface, ignoring the rest of the arguments. -h or -l have priority, so the first argument will be the one who decides the action." << endl;
     cout << endl;
     cout << "Environment variables:" << endl;
 #ifdef _WIN32
@@ -85,6 +86,9 @@ CLI_EXIT_STATUS run_cli(int argc, char *argv[])
         else if (arg == "-l" || arg == "--list") {
             print_list();
             return CLI_EXIT_STATUS::OK;
+        }
+        else if (arg == "--tui") {
+            return CLI_EXIT_STATUS::FORCE_RUN_TUI;
         }
         else {
             std::cerr << "Unknown option: " << arg << "\n";
